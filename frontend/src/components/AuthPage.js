@@ -25,7 +25,7 @@ export default function AuthPage({ onAuthenticated }) {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-indigo-100 to-slate-100 flex items-center justify-center p-6">
+    <div className="min-h-screen bg-gradient-to-br from-indigo-100 to-slate-100 flex flex-col items-center justify-center p-6">
       <div className="w-full max-w-4xl grid md:grid-cols-2 bg-white rounded-3xl shadow-lg overflow-hidden border">
         <div className="p-8 bg-indigo-700 text-white">
           <div className="text-3xl font-bold">Unified Academic & Skill Learning Companion</div>
@@ -56,6 +56,14 @@ export default function AuthPage({ onAuthenticated }) {
           </button>
         </div>
       </div>
+      <footer className="mt-8 text-center">
+        <p className="text-sm text-gray-500 font-medium">
+          Developed with <span className="text-red-500 animate-pulse inline-block">❤️</span> by{" "}
+          <span className="text-indigo-600 font-semibold hover:text-indigo-800 transition-colors">
+            Mohanapriya Kumar
+          </span>
+        </p>
+      </footer>
     </div>
   );
 }

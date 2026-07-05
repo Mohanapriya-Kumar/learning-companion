@@ -492,8 +492,8 @@ export default function Dashboard({ user, refreshUser, onLogout }) {
 
   if (!user?.current_mode) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-indigo-50 to-blue-100 p-8">
-        <div className="max-w-5xl mx-auto bg-white rounded-3xl border p-8">
+      <div className="min-h-screen bg-gradient-to-br from-indigo-50 to-blue-100 p-8 flex flex-col justify-between items-center">
+        <div className="max-w-5xl w-full bg-white rounded-3xl border p-8">
           <Topbar
             title="Choose your motive first"
             subtitle="No subject priorities or resources are shown until the student chooses exams or placements."
@@ -563,6 +563,15 @@ export default function Dashboard({ user, refreshUser, onLogout }) {
             Continue
           </button>
         </div>
+
+        <footer className="mt-8 text-center">
+          <p className="text-sm text-gray-500 font-medium">
+            Developed with <span className="text-red-500 animate-pulse inline-block">❤️</span> by{" "}
+            <span className="text-indigo-600 font-semibold hover:text-indigo-800 transition-colors">
+              Mohanapriya Kumar
+            </span>
+          </p>
+        </footer>
       </div>
     );
   }
@@ -1094,6 +1103,15 @@ export default function Dashboard({ user, refreshUser, onLogout }) {
             )}
           </div>
         )}
+        {/* Footer */}
+        <footer className="mt-12 border-t border-gray-200/60 pt-6 pb-2 text-center">
+          <p className="text-sm text-gray-500 font-medium">
+            Developed with <span className="text-red-500 animate-pulse inline-block">❤️</span> by{" "}
+            <span className="text-indigo-600 font-semibold hover:text-indigo-800 transition-colors">
+              Mohanapriya Kumar
+            </span>
+          </p>
+        </footer>
       </div>
     </div>
   );
